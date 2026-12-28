@@ -1,1 +1,0 @@
-Add your own photos with these filenames (JPG): brazil-hero.jpg, community.jpg, pitch.jpg, augustus.jpg, team.jpg, saopaulo.jpg, final.jpg. Only publish community photos with appropriate permission. The page works without these photos, using an illustration and labeled placeholders.
